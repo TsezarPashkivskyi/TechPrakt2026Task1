@@ -1,0 +1,65 @@
+/* Контейнер трекера */
+.task-tracker {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.task-tracker h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+/* Поле вводу */
+#task-input {
+  width: 70%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Кнопка */
+#add-btn {
+  width: 25%;
+  padding: 10px;
+  margin-left: 2%;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#add-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Список завдань */
+#task-list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Окреме завдання */
+#task-list li {
+  padding: 12px;
+  background-color: #f9f9f9;
+  border: 1px solid #eee;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  user-select: none; /* Щоб текст не виділявся при частих кліках */
+  transition: background-color 0.2s;
+}
+
+#task-list li:hover {
+  background-color: #f1f1f1;
+}
